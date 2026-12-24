@@ -48,7 +48,7 @@
     "@videojs/core": "10.0.0-beta.24",
     "@videojs/react": "10.0.0-beta.24",
     "@vitejs/plugin-react-swc": "^4.3.3",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
